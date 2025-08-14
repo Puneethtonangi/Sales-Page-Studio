@@ -1,0 +1,23 @@
+{
+  "name": "sales-page-studio",
+  "version": "1.0.0",
+  "description": "Generate structured sales pages with PAS/AIDA, brand voice mirroring, and per-section regeneration.",
+  "type": "module",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.55.0",
+    "zod": "^3.23.8"
+  }
+}

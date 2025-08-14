@@ -1,0 +1,110 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sales Page Studio - Professional Sales Copy Generator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Generate high-converting sales pages with AI-powered PAS and AIDA frameworks" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>📊 Sales Page Studio</h1>
+      <div class="mode-switch">
+        <label>
+          📋 Framework:
+          <select id="framework">
+            <option value="PAS">PAS (Problem-Agitate-Solution)</option>
+            <option value="AIDA">AIDA (Attention-Interest-Desire-Action)</option>
+          </select>
+        </label>
+        <button id="generateBtn">✨ Generate Sales Page</button>
+        <button id="analyzeBtn" disabled>🔍 Analyze Performance</button>
+        <button id="exportNotionBtn" disabled>📤 Export to Notion</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="left">
+        <h2>🎯 Project Configuration</h2>
+        
+        <div class="form-section">
+          <label for="brandVoiceText">🎨 Brand Voice Source</label>
+          <textarea
+            id="brandVoiceText"
+            placeholder="Paste existing copy that represents your brand voice and tone. This helps the AI match your writing style..."
+            rows="4"
+          ></textarea>
+        </div>
+
+        <h3>📦 Product Information</h3>
+        <div class="form-section">
+          <label for="productName">Product Name</label>
+          <input id="productName" placeholder="Enter your product or service name" />
+          
+          <label for="productDesc">Product Description</label>
+          <textarea id="productDesc" placeholder="Brief description of what you're selling and its core value proposition" rows="3"></textarea>
+          
+          <label for="productAudience">Target Audience</label>
+          <textarea id="productAudience" placeholder="Describe your ideal customer - demographics, pain points, goals" rows="3"></textarea>
+          
+          <label for="productPainPoints">Pain Points</label>
+          <textarea id="productPainPoints" placeholder="List the main problems your audience faces (one per line)" rows="4"></textarea>
+          
+          <label for="productBenefits">Key Benefits</label>
+          <textarea id="productBenefits" placeholder="List the main benefits of your solution (one per line)" rows="4"></textarea>
+        </div>
+
+        <h3>⭐ Social Proof</h3>
+        <div class="form-section">
+          <label for="productTestimonials">Customer Testimonials</label>
+          <textarea
+            id="productTestimonials"
+            placeholder='Enter testimonials as JSON objects, one per line:
+{"author":"Sarah Johnson","role":"Marketing Director","quote":"This tool increased our conversion rate by 40%"}
+{"author":"Mike Chen","role":"Startup Founder","quote":"Saved us weeks of copywriting work"}'
+            rows="4"
+          ></textarea>
+        </div>
+
+        <h3>⚙️ Additional Settings</h3>
+        <div class="form-section">
+          <label for="complianceNotes">Compliance & Legal Notes</label>
+          <textarea
+            id="complianceNotes"
+            placeholder="Any compliance requirements, disclaimers, or regulatory constraints to include"
+            rows="3"
+          ></textarea>
+          
+          <label for="tone">Desired Tone</label>
+          <input id="tone" placeholder="e.g., professional, friendly, urgent, conversational" />
+          
+          <label for="cta">Call to Action</label>
+          <input id="cta" placeholder="e.g., Start Free Trial, Get Instant Access, Buy Now" />
+        </div>
+      </section>
+
+      <section class="right">
+        <h2>📄 Generated Sales Page</h2>
+        <div id="pageMeta" class="meta"></div>
+        <div id="sections">
+          <div style="text-align: center; padding: 3rem; color: var(--text-muted);">
+            <div style="font-size: 3rem; margin-bottom: 1rem;">🚀</div>
+            <h3>Ready to Generate Your Sales Page?</h3>
+            <p>Fill out the form on the left and click "Generate Sales Page" to create your high-converting sales copy.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <div id="status">Ready to generate your first sales page</div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
